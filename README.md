@@ -9,17 +9,19 @@
 
 ## Как собрать и запустить
 
-Откройте терминал в папке `java-14` и выполните:
+Если вы уже находитесь в папке `C:\Users\Student\Desktop\java-14`, не нужно вводить `cd java-14`.
 
-```bash
-javac -encoding UTF-8 Main.java
-java Main
-```
-
-Или просто запустите готовый скрипт:
+Запустите приложение так:
 
 ```powershell
-run.bat
+.\run.bat
+```
+
+Если вы хотите запускать вручную, используйте полные пути к JDK:
+
+```powershell
+"C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin\javac.exe" -encoding UTF-8 Main.java
+"C:\Program Files\Microsoft\jdk-17.0.18.8-hotspot\bin\java.exe" Main
 ```
 
 После этого откроется окно приложения.
